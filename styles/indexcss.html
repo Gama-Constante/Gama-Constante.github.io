@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi Página</title>
+  <style>
+    /* Estilos generales */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+
+    table {
+      width: 800px;
+      margin: 0 auto;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    td, th {
+      padding: 10px;
+      text-align: center;
+      border: 1px solid #ccc;
+    }
+
+    th {
+      background-color: #ddd;
+    }
+
+    tr:nth-child(even) td {
+      background-color: #f9f9f9;
+    }
+
+    h1 {
+      color: #333;
+      margin: 0 0 10px 0;
+    }
+
+    h2 {
+      color: #333;
+      margin-top: 20px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    p {
+      color: #555;
+      margin: 5px 0;
+    }
+
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Foto de perfil */
+    .profile-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    /* Contenedor principal */
+    .profile-info {
+      text-align: left;
+      padding-left: 20px;
+    }
+
+    /* Lista de pasatiempos */
+    ul {
+      list-style-type: disc;
+      padding-left: 40px;
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Tabla principal -->
+  <table>
+    <tr>
+      <!-- Foto de perfil -->
+      <td style="width:150px; vertical-align: top;">
+        <img src="images/perfil.jpeg" alt="Foto de Harold Gamaliel Constante Cruz" class="profile-img">
+      </td>
+
+      <!-- Información personal -->
+      <td class="profile-info">
+        <h1>Este es mi vlog personal</h1>
+        <p>Soy Harold Gamaliel Constante Cruz.</p>
+        <p>Me dicen Gama o el Gama y estudio en la Universidad Tecnológica de Coahuila.</p>
+        <p>
+          <a href="https://www.facebook.com/harold.gamaliel.9" target="_blank">Mi perfil de Facebook</a>
+        </p>
+      </td>
+    </tr>
+
+    <!-- Actividades -->
+    <tr>
+      <td colspan="2">
+        <h2>Mis Actividades Diarias</h2>
+        <table>
+          <tr>
+            <th>Día</th>
+            <th>Actividad</th>
+            <th>Hora</th>
+          </tr>
+          <tr>
+            <td>Lunes</td><td>Ir a clases</td><td>08:00 - 14:00</td>
+          </tr>
+          <tr>
+            <td>Martes</td><td>Hacer ejercicio</td><td>18:00</td>
+          </tr>
+          <tr>
+            <td>Miércoles</td><td>Estudiar programación</td><td>20:00</td>
+          </tr>
+          <tr>
+            <td>Jueves</td><td>Ver series</td><td>21:00</td>
+          </tr>
+          <tr>
+            <td>Viernes</td><td>Salir con amigos</td><td>19:00</td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- Pasatiempos -->
+    <tr>
+      <td colspan="2">
+        <h2>Mis Pasatiempos</h2>
+        <ul>
+          <li>Escuchar música</li>
+          <li>Jugar videojuegos</li>
+          <li>Programar</li>
+          <li>Ver películas</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
